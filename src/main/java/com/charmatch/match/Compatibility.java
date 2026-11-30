@@ -34,7 +34,7 @@ public final class Compatibility {
     /** 결제 후에만 공개되는 상세 4항목. */
     public static List<Section> detail(CharacterType a, CharacterType b) {
         String clash = a.lead() == b.lead()
-                ? (a.lead() == 'L' ? "약속 장소·일정을 누가 정할지로 부딪쳤요. 번갈아 정하는 규칙을 만들어 보세요."
+                ? (a.lead() == 'L' ? "약속 장소·일정을 누가 정할지로 부딪쳐요. 번갈아 정하는 규칙을 만들어 보세요."
                                    : "둘 다 먼저 말을 안 꺼내서 서운함이 쌓여요. '오늘 하나만 말하기'를 정해 보세요.")
                 : "끄는 쪽이 지치면 '왜 나만 해?'가 터져요. 받쳐 주는 쪽이 가끔 먼저 제안해 주세요.";
         String talk = a.judge() != b.judge()
