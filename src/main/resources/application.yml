@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: char-match
+  datasource:
+    # 파일 DB: 설치 없이 맥·윈도우 모두 동작. 데이터는 ./data 폴더에 남는다.
+    url: jdbc:h2:file:./data/charmatch;AUTO_SERVER=FALSE
+    username: sa
+    password: ""
+    hikari:
+      maximum-pool-size: 5
+  jpa:
+    hibernate:
+      ddl-auto: update        # MVP 단계. 운영 전환 시 Flyway로 바꾼다.
+    open-in-view: false
+server:
+  port: 8080
+  tomcat:
+    threads:
+      max: 20
+
+app:
+  payment:
+    mode: MOCK               # MOCK: 목업 결제 / FAKE_DOOR: 클릭만 기록
+    amount: 1900
+  admin:
+    token: ${ADMIN_TOKEN:change-me}   # 배포 시 환경 변수 ADMIN_TOKEN으로 바꾼다
