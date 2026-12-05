@@ -25,6 +25,12 @@
 
 ## ✨ 화면
 
+**▶ 내레이션 시연 영상 (65초, 목소리·배경음 포함)** 이미지를 누르면 영상이 열려요.
+
+[<img src="docs/demo/narrated-poster.jpg" width="640" alt="char-match 내레이션 시연 영상 (클릭하면 재생)"/>](docs/demo/narrated.mp4)
+
+**GIF**
+
 `./gradlew bootRun`으로 띄운 앱을 자동으로 조작해 녹화했어요. 12문항 답하기 → 결과 → 친구 초대 링크 → 친구가 답하기 → 궁합 → 목업 결제 → 상세 궁합 순서예요. 영상: [docs/demo/demo.mp4](docs/demo/demo.mp4)
 
 <img src="docs/demo/demo.gif" width="360" alt="char-match 시연"/>
